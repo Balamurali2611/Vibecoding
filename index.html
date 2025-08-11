@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Budget Buddy Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>💼 Budget Buddy Pro</h1>
+
+  <form id="expenseForm">
+    <input type="text" id="desc" placeholder="Expense description" required />
+    <input type="number" id="amount" placeholder="Amount" required />
+    <select id="category">
+      <option value="Food">Food</option>
+      <option value="Transport">Transport</option>
+      <option value="Rent">Rent</option>
+      <option value="Entertainment">Entertainment</option>
+    </select>
+    <button type="submit">Add Expense</button>
+  </form>
+
+  <div id="summary">
+    <h2>Summary</h2>
+    <p>Total Expenses: ₹<span id="total">0</span></p>
+  </div>
+
+  <ul id="expenseList"></ul>
+
+  <canvas id="expenseChart" width="300" height="300"></canvas>
+  <button id="exportCSV">Export to CSV</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

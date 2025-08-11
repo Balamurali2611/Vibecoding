@@ -1,0 +1,53 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 40px;
+    background: #f0f8ff;
+    color: #333;
+  }
+  h1 {
+    color: #0077cc;
+  }
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    min-width: 180px;
+  }
+  button {
+    padding: 8px 12px;
+    background-color: #0077cc;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #005fa3;
+  }
+  #summary {
+    margin: 20px 0;
+    padding: 10px;
+    background: #e0f7fa;
+    border-left: 4px solid #0077cc;
+  }
+  #expenseList {
+    list-style-type: none;
+    padding: 0;
+  }
+  #expenseList li {
+    margin: 5px 0;
+    background: #fff;
+    padding: 8px;
+    border-left: 4px solid #0077cc;
+  }
+  canvas {
+    margin-top: 30px;
+    max-width: 300px;
+    max-height: 300px;
+    display: block;
+  }
+  
